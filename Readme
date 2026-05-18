@@ -1,0 +1,41 @@
+JOUR 1 — Flask : comprendre le web “à la main”
+Objectif
+
+Comprendre :
+
+routes,
+requêtes HTTP,
+JSON,
+méthodes GET/POST,
+logique API simple.
+Projet (2h)
+
+Construis une mini API “Task Manager”.
+
+Fonctionnalités :
+
+GET /tasks
+POST /tasks
+DELETE /tasks/{id}
+stockage en mémoire (liste Python)
+Ce que tu dois ressentir
+
+Flask doit te donner l’impression :
+
+d’être libre,
+de contrôler le flux,
+de comprendre ce qui se passe.
+
+Ce que tu vas probablement détester
+validation manuelle,
+structure peu stricte,
+organisation qui devient vite bordélique.
+
+Et c’est NORMAL.
+
+Concepts à explorer
+app.route()
+request.json
+jsonify()
+méthodes HTTP
+codes de statut HTTP
